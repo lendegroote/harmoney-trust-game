@@ -1,0 +1,8 @@
+<svg width="331" height="331" viewBox="0 0 331 331" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="165.1" cy="165.1" r="165.1" fill="url(#a)"/>
+<path d="M165.1 330.195C240.348 330.195 303.839 279.854 323.731 211.013C330.862 186.334 309.375 165.095 283.686 165.095H46.5139C20.825 165.095 -0.661821 186.334 6.46933 211.013C26.3612 279.854 89.8517 330.195 165.1 330.195Z" fill="url(#b)"/>
+<defs>
+<linearGradient id="a" x1="165.1" y1="0" x2="165.1" y2="198.46" gradientUnits="userSpaceOnUse"><stop stop-color="#CAB7EB"/><stop offset="1" stop-color="white"/></linearGradient>
+<linearGradient id="b" x1="-80.6242" y1="102.326" x2="165.1" y2="330.195" gradientUnits="userSpaceOnUse"><stop stop-color="white"/><stop offset="1" stop-color="#CAB7EB"/></linearGradient>
+</defs>
+</svg>
